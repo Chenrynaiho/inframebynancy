@@ -123,3 +123,25 @@ fetch("content.json", { cache: "no-cache" }).then((r) => r.json()).then((S) => {
     if (e.key === "ArrowRight") go(idx + 1);
   });
 });
+
+/* Keep the address as plain inframebynancy.com: menu links scroll without adding #section */
+{
+  document.addEventListener("click", (e) => {
+    const a = e.target.closest('a[href^="#"]');
+    if (!a) return;
+    const id = a.getAttribute("href").slice(1);
+    const target = id ? document.getElementById(id) : null;
+    if (!target) return;
+    e.preventDefault();
+    target.scrollIntoView({ behavior: matchMedia("(prefers-reduced-motion: reduce)").matches ? "auto" : "smooth" });
+  });
+  // If someone arrives on an old link like /#work, still jump there, then tidy the address
+  // (leaves Netlify login links like #invite_token alone)
+  const h = location.hash.slice(1);
+  if (h && !h.includes("token") && !h.includes("=")) {
+    history.replaceState(null, "", location.pathname + location.search);
+    const go = () => document.getElementById(h)?.scrollIntoView();
+    setTimeout(go, 300);
+    addEventListener("load", () => setTimeout(go, 50));
+  }
+}
