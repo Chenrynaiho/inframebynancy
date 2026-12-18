@@ -39,10 +39,12 @@ fetch("content.json", { cache: "no-cache" }).then((r) => r.json()).then((S) => {
       .map((p, i) => ({ p, i }))
       .filter(({ p }) => active === "All" || p.category === active)
       .map(({ p, i }) => {
-        const inner = `${photo(p.images[0], p.title, "3/4")}<span class="cap"><b>${esc(p.title)}</b><span>${esc(p.category)}${p.link ? " · view gallery ↗" : ""}</span></span>`;
+        const label = p.title || p.images[0]?.alt || "photo";
+        const cap = p.link ? `<span class="cap"><span>View gallery ↗</span></span>` : "";
+        const inner = `${photo(p.images[0], p.title, "3/4")}${cap}`;
         return p.link
-          ? `<a class="tile" href="${esc(p.link)}" target="_blank" rel="noopener">${inner}</a>`
-          : `<button type="button" class="tile" data-i="${i}" aria-label="Open ${esc(p.title)}">${inner}</button>`;
+          ? `<a class="tile" href="${esc(p.link)}" target="_blank" rel="noopener" aria-label="${esc(label)}">${inner}</a>`
+          : `<button type="button" class="tile" data-i="${i}" aria-label="Open ${esc(label)}">${inner}</button>`;
       }).join("");
   };
   $("filters").addEventListener("click", (e) => {
@@ -101,8 +103,10 @@ fetch("content.json", { cache: "no-cache" }).then((r) => r.json()).then((S) => {
     const t = e.target.closest("button.tile");
     if (!t) return;
     const p = S.projects[+t.dataset.i];
-    $("lbTitle").textContent = p.title;
-    $("lbText").textContent = p.text;
+    $("lbTitle").textContent = p.title || "";
+    $("lbTitle").hidden = true;
+    $("lbText").textContent = p.text || "";
+    $("lbText").hidden = !p.text;
     count = p.images.length;
     track.innerHTML = p.images.map((im, k) => `<div>${photo(im, `Photo ${k + 1}`)}</div>`).join("");
     lb.showModal();
