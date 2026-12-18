@@ -43,7 +43,7 @@ collections:
             summary: "{{fields.title}} · {{fields.category}}"
             fields:
               - { label: Name (for the editor, not shown on the site), name: title, widget: string, required: false }
-              - { label: Category (must match a filter button), name: category, widget: string }
+              - { label: Category, name: category, widget: select, options: ["Editorial", "Commercial", "Events & Headshots", "Personal"] }
               - { label: Pixieset gallery link (optional; the tile opens this instead), name: link, widget: string, required: false }
               - { label: Short description, name: text, widget: text, required: false }
               - label: Photos (the first one is the cover)
