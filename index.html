@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>In Frame by Nancy</title>
+<meta name="claude:search" content="A photography portfolio website for a commercial, editorial and portrait photographer. Visitors browse an edge-to-edge photo grid with filters, read an about section and a client testimonial, and send an inquiry through a booking form. Full-bleed darkened photo hero with cream italic serif lettering and rust-brown buttons.">
+<meta name="description" content="In Frame by Nancy: commercial, editorial and portrait photography using color and composition to tell stories rooted in culture.">
+<meta property="og:title" content="In Frame by Nancy">
+<meta property="og:description" content="Commercial, editorial and portrait photography rooted in culture, told in color.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,400;1,500&family=Karla:wght@400;500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+<script src="https://identity.netlify.com/v1/netlify-identity-widget.js"></script>
+</head>
+<body>
+
+<header class="nav" id="nav">
+  <a class="logo" href="#top">In Frame <em>by Nancy</em></a>
+  <nav>
+    <a href="#work">Work</a>
+    <a href="#about">About</a>
+    <a href="#contact">Contact</a>
+  </nav>
+</header>
+
+<main>
+  <section class="hero" id="top">
+    <div class="hero-bg" id="heroBg"></div>
+    <div class="hero-inner">
+      <p class="kicker">In Frame</p>
+      <h1>by Nancy</h1>
+      <div class="hero-btns">
+        <a class="btn" href="#work">Work</a>
+        <a class="btn" href="#about">About</a>
+      </div>
+    </div>
+    <div class="social" id="heroSocial"></div>
+  </section>
+
+  <section class="work" id="work">
+    <div class="work-head">
+      <h2>Work</h2>
+      <div class="filters" id="filters" role="group" aria-label="Filter projects"></div>
+    </div>
+    <div class="grid" id="grid"></div>
+  </section>
+
+  <section class="about" id="about">
+    <div class="about-grid">
+      <div class="about-img" id="aboutImg"></div>
+      <div class="card about-card">
+        <h2>About me</h2>
+        <p id="aboutIntro"></p>
+        <ul id="aboutPoints"></ul>
+        <p id="aboutOutro"></p>
+        <a class="mail" id="aboutEmail" href="#"></a>
+      </div>
+    </div>
+  </section>
+
+  <section class="kind">
+    <div class="kind-inner" id="testimonials"></div>
+  </section>
+
+  <section class="contact" id="contact">
+    <div class="contact-grid">
+      <div>
+        <h2>Let's talk</h2>
+        <p class="label">Contact</p>
+        <a class="mail" id="contactEmail" href="#"></a>
+        <div class="social dark" id="contactSocial"></div>
+      </div>
+      <form class="card" name="inquiry" method="POST" data-netlify="true" netlify-honeypot="bot-field" id="form">
+        <h3>Ready to frame your moment?</h3>
+        <input type="hidden" name="form-name" value="inquiry">
+        <p class="hp"><label>Leave this empty <input name="bot-field"></label></p>
+        <label>First and last name *<input id="f-name" name="name" required autocomplete="name"></label>
+        <label>Email *<input id="f-email" type="email" name="email" required autocomplete="email"></label>
+        <label>Which service are you interested in? *
+          <select id="f-service" name="service" required><option value="">Choose one</option></select>
+        </label>
+        <label>When are you interested in having it?<input id="f-when" name="when" placeholder="Month, date or season"></label>
+        <label>Any additional information or questions?<textarea id="f-notes" name="notes" rows="4"></textarea></label>
+        <button class="btn" type="submit">Send</button>
+        <p class="status" id="status" role="status"></p>
+      </form>
+    </div>
+  </section>
+</main>
+
+<footer>© <span id="yr"></span> In Frame by Nancy</footer>
+
+<dialog id="lightbox" aria-labelledby="lbTitle">
+  <div class="lb-head">
+    <div>
+      <h3 id="lbTitle"></h3>
+      <p id="lbText"></p>
+    </div>
+    <button class="round" id="lbClose" aria-label="Close">✕</button>
+  </div>
+  <div class="lb-track" id="lbTrack"></div>
+  <div class="lb-nav">
+    <button class="round" id="lbPrev" aria-label="Previous photo">←</button>
+    <span id="lbCount"></span>
+    <button class="round" id="lbNext" aria-label="Next photo">→</button>
+  </div>
+</dialog>
+
+<script src="app.js"></script>
+<script>
+  // Sends you to the editor after you accept your invite or log in
+  if (window.netlifyIdentity) {
+    netlifyIdentity.on("init", (user) => {
+      if (!user) netlifyIdentity.on("login", () => { document.location.href = "/admin/"; });
+    });
+  }
+</script>
+</body>
+</html>

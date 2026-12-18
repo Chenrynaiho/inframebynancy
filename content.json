@@ -1,0 +1,187 @@
+{
+  "email": "inframebynancy@gmail.com",
+  "instagram": "inframebynancy",
+  "linkedin": "https://www.linkedin.com/in/nancyhenryn/",
+  "hero": {
+    "image": {
+      "src": "",
+      "alt": "Two women in football jerseys against a metal shutter",
+      "tone": "#6b3a2a"
+    }
+  },
+  "categories": [
+    "Editorial",
+    "Commercial",
+    "Events & Headshots",
+    "Personal"
+  ],
+  "projects": [
+    {
+      "title": "Topicals Beauty Editorial",
+      "category": "Editorial",
+      "link": "",
+      "text": "A color-led beauty editorial concept inspired by Topicals.",
+      "images": [
+        {
+          "src": "",
+          "alt": "Beauty editorial, two models with Topicals product",
+          "tone": "#e58fb5",
+          "ratio": "3/4"
+        },
+        {
+          "src": "",
+          "alt": "Beauty editorial, frame 2",
+          "tone": "#c96591",
+          "ratio": "3/4"
+        }
+      ]
+    },
+    {
+      "title": "Fruit Market",
+      "category": "Commercial",
+      "link": "",
+      "text": "A fashion concept shoot set in a neighborhood fruit market.",
+      "images": [
+        {
+          "src": "",
+          "alt": "Two models posing in a fruit market under striped umbrellas",
+          "tone": "#e0822e",
+          "ratio": "3/4"
+        },
+        {
+          "src": "",
+          "alt": "Fruit market, frame 2",
+          "tone": "#3f7fbf",
+          "ratio": "3/4"
+        }
+      ]
+    },
+    {
+      "title": "Sunflower Portrait",
+      "category": "Personal",
+      "link": "",
+      "text": "Studio portrait in red against violet.",
+      "images": [
+        {
+          "src": "",
+          "alt": "Portrait with sunflowers in hair, red sweater, purple backdrop",
+          "tone": "#9b3fb5",
+          "ratio": "3/4"
+        }
+      ]
+    },
+    {
+      "title": "Fashionology Summit",
+      "category": "Events & Headshots",
+      "link": "https://inframebynancy.pixieset.com/fashionologysummit/",
+      "text": "Media team coverage of the Fashionology Summit.",
+      "images": [
+        {
+          "src": "",
+          "alt": "Fashionology Summit",
+          "tone": "#8fb6d9",
+          "ratio": "3/4"
+        }
+      ]
+    },
+    {
+      "title": "Monique Leshman E-commerce",
+      "category": "Commercial",
+      "link": "https://inframebynancy.pixieset.com/moniqueleshmanecommshoot/",
+      "text": "E-commerce fashion imagery for Monique Leshman's collection launch.",
+      "images": [
+        {
+          "src": "",
+          "alt": "Monique Leshman e-commerce shoot",
+          "tone": "#b8a089",
+          "ratio": "3/4"
+        }
+      ]
+    },
+    {
+      "title": "Creativeface Magazine, NYC Issue",
+      "category": "Editorial",
+      "link": "",
+      "text": "Editorial story for Creativeface Magazine's New York City issue.",
+      "images": [
+        {
+          "src": "",
+          "alt": "Creativeface editorial",
+          "tone": "#e8b98a",
+          "ratio": "3/4"
+        }
+      ]
+    },
+    {
+      "title": "World Cup",
+      "category": "Personal",
+      "link": "",
+      "text": "A concept shoot celebrating football culture and the fans who carry it.",
+      "images": [
+        {
+          "src": "",
+          "alt": "World Cup concept",
+          "tone": "#b23a2e",
+          "ratio": "3/4"
+        }
+      ]
+    },
+    {
+      "title": "And Then Some",
+      "category": "Personal",
+      "link": "",
+      "text": "An ongoing portrait series.",
+      "images": [
+        {
+          "src": "",
+          "alt": "And Then Some portrait",
+          "tone": "#5a3326",
+          "ratio": "3/4"
+        }
+      ]
+    },
+    {
+      "title": "Events and Headshots",
+      "category": "Events & Headshots",
+      "link": "https://inframebynancy.pixieset.com/",
+      "text": "Event coverage and professional headshots.",
+      "images": [
+        {
+          "src": "",
+          "alt": "Headshot",
+          "tone": "#7d6a5e",
+          "ratio": "3/4"
+        }
+      ]
+    }
+  ],
+  "about": {
+    "image": {
+      "src": "",
+      "alt": "Nancy at her desk",
+      "tone": "#3a2a22",
+      "ratio": "4/5"
+    },
+    "intro": "Hi! Welcome to my page, I'm so happy you're here :)",
+    "points": [
+      "Commercial, editorial and portrait photographer",
+      "College student studying economics, with a focus on sustainable development",
+      "Passionate about using color and composition to bring cultural elements into storytelling"
+    ],
+    "outro": "Look around or reach out :)"
+  },
+  "testimonials": [
+    {
+      "quote": "Not only did Nancy produce quality photos, she is incredibly well-mannered, approachable, and took the time to listen to my vision, offering insightful suggestions along the way. She maintained a positive and respectful attitude throughout the entire session, making the experience both enjoyable and comfortable. The final images were placed in an annual award-winning publication. I highly recommend this talented and positive photographer.",
+      "name": "Annie Hollands Lanscek",
+      "role": "LVEDC Marketing Administrator"
+    }
+  ],
+  "services": [
+    "Headshots",
+    "Events",
+    "Portraits / Personal Shoots",
+    "Signage / Products",
+    "Videography"
+  ]
+}
