@@ -42,7 +42,7 @@ collections:
             widget: list
             summary: "{{fields.title}} · {{fields.category}}"
             fields:
-              - { label: Title, name: title, widget: string }
+              - { label: Name (for the editor, not shown on the site), name: title, widget: string, required: false }
               - { label: Category (must match a filter button), name: category, widget: string }
               - { label: Pixieset gallery link (optional; the tile opens this instead), name: link, widget: string, required: false }
               - { label: Short description, name: text, widget: text, required: false }
