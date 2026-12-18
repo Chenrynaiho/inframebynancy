@@ -45,7 +45,16 @@ fetch("content.json", { cache: "no-cache" }).then((r) => r.json()).then((S) => {
         return p.link
           ? `<a class="tile" href="${esc(p.link)}" target="_blank" rel="noopener" aria-label="${esc(label)}">${inner}</a>`
           : `<button type="button" class="tile" data-i="${i}" aria-label="Open ${esc(label)}">${inner}</button>`;
-      }).join("");
+      }).join("") + moreTile();
+  };
+  // "More" tile at the end of the grid, linking to the full Pixieset galleries
+  const moreTile = () => {
+    const m = S.more;
+    if (!m || !m.link) return "";
+    return `<a class="tile more" href="${esc(m.link)}" target="_blank" rel="noopener" aria-label="${esc((m.label || "More") + ": " + (m.sub || "see more galleries"))}">
+        ${photo(m.image, "", "3/4")}
+        <span class="more-cta"><b>${esc(m.label || "More")}</b>${m.sub ? `<span>${esc(m.sub)}</span>` : ""}<i>View galleries ↗</i></span>
+      </a>`;
   };
   $("filters").addEventListener("click", (e) => {
     const b = e.target.closest("button");

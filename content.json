@@ -463,5 +463,15 @@
     "Headshots",
     "Events",
     "Portraits / Personal Shoots"
-  ]
+  ],
+  "more": {
+    "label": "More",
+    "sub": "Headshots, events and full galleries",
+    "link": "https://inframebynancy.pixieset.com/",
+    "image": {
+      "src": "images/more-group.jpg",
+      "alt": "Group portrait of students in black and white formalwear on a grand staircase",
+      "tone": "#3a2a22"
+    }
+  }
 }
