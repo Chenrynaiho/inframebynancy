@@ -27,24 +27,6 @@
           "alt": "Three models in Ghana, Brasil and Paris football jerseys in front of a goal net",
           "tone": "#3d6fa8",
           "ratio": "3/4"
-        },
-        {
-          "src": "images/world-cup-goal-line.jpg",
-          "alt": "Three young men in football jerseys lined up against a goal net",
-          "tone": "#c8603a",
-          "ratio": "3/4"
-        },
-        {
-          "src": "images/world-cup-brasil.jpg",
-          "alt": "Woman in a green and yellow Brasil jersey framed between two players",
-          "tone": "#3e7a4c",
-          "ratio": "3/4"
-        },
-        {
-          "src": "images/world-cup-portugal.jpg",
-          "alt": "Woman in a red Portugal jersey and camo pants posing against a blue and yellow mural",
-          "tone": "#e2b416",
-          "ratio": "3/4"
         }
       ]
     },
@@ -58,6 +40,48 @@
           "src": "images/showroom-portrait.jpg",
           "alt": "Woman in a blue printed dress holding a sculptural yellow garment among clothing racks",
           "tone": "#d9a520",
+          "ratio": "3/4"
+        }
+      ]
+    },
+    {
+      "title": "Goal Line",
+      "category": "Personal",
+      "link": "",
+      "text": "A concept shoot celebrating football culture and the fans who carry it.",
+      "images": [
+        {
+          "src": "images/world-cup-goal-line.jpg",
+          "alt": "Three young men in football jerseys lined up against a goal net",
+          "tone": "#c8603a",
+          "ratio": "3/4"
+        }
+      ]
+    },
+    {
+      "title": "Brasil",
+      "category": "Personal",
+      "link": "",
+      "text": "A concept shoot celebrating football culture and the fans who carry it.",
+      "images": [
+        {
+          "src": "images/world-cup-brasil.jpg",
+          "alt": "Woman in a green and yellow Brasil jersey framed between two players",
+          "tone": "#3e7a4c",
+          "ratio": "3/4"
+        }
+      ]
+    },
+    {
+      "title": "Portugal",
+      "category": "Personal",
+      "link": "",
+      "text": "A concept shoot celebrating football culture and the fans who carry it.",
+      "images": [
+        {
+          "src": "images/world-cup-portugal.jpg",
+          "alt": "Woman in a red Portugal jersey and camo pants posing against a blue and yellow mural",
+          "tone": "#e2b416",
           "ratio": "3/4"
         }
       ]
