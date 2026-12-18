@@ -267,6 +267,174 @@
           "ratio": "3/4"
         }
       ]
+    },
+    {
+      "title": "Showroom Fitting",
+      "category": "Events & Headshots",
+      "link": "",
+      "text": "",
+      "images": [
+        {
+          "src": "images/showroom-fitting.jpg",
+          "alt": "Designer fitting a striped and cream top on a guest in a showroom",
+          "tone": "#e9c79a",
+          "ratio": "3/4"
+        }
+      ]
+    },
+    {
+      "title": "Blush",
+      "category": "Personal",
+      "link": "",
+      "text": "",
+      "images": [
+        {
+          "src": "images/pink-dress-portrait.jpg",
+          "alt": "Woman in a pale pink dress with a draped neck against a pink wall",
+          "tone": "#e8a3a3",
+          "ratio": "3/4"
+        }
+      ]
+    },
+    {
+      "title": "Showroom Laughter",
+      "category": "Events & Headshots",
+      "link": "",
+      "text": "",
+      "images": [
+        {
+          "src": "images/showroom-laughter.jpg",
+          "alt": "Two women laughing while shopping bags and clothing racks",
+          "tone": "#d9b06a",
+          "ratio": "3/4"
+        }
+      ]
+    },
+    {
+      "title": "Showroom Champagne",
+      "category": "Events & Headshots",
+      "link": "",
+      "text": "",
+      "images": [
+        {
+          "src": "images/showroom-champagne.jpg",
+          "alt": "Woman in a blue printed dress raising a champagne glass among clothing racks",
+          "tone": "#7aa3d9",
+          "ratio": "3/4"
+        }
+      ]
+    },
+    {
+      "title": "Painted Bag",
+      "category": "Events & Headshots",
+      "link": "",
+      "text": "",
+      "images": [
+        {
+          "src": "images/painted-bag.jpg",
+          "alt": "Hand-painted gingham bag with two portraits among accessories",
+          "tone": "#e8703a",
+          "ratio": "3/4"
+        }
+      ]
+    },
+    {
+      "title": "Brasil Goalpost",
+      "category": "Personal",
+      "link": "",
+      "text": "",
+      "images": [
+        {
+          "src": "images/brasil-goalpost.jpg",
+          "alt": "Woman in a Brasil jersey holding a football against a goalpost",
+          "tone": "#3e7a4c",
+          "ratio": "3/4"
+        }
+      ]
+    },
+    {
+      "title": "Doorway",
+      "category": "Personal",
+      "link": "",
+      "text": "",
+      "images": [
+        {
+          "src": "images/portugal-doorway.jpg",
+          "alt": "Woman in a red Portugal jersey and camo pants leaning in a doorway",
+          "tone": "#d9d4c8",
+          "ratio": "3/4"
+        }
+      ]
+    },
+    {
+      "title": "Posters",
+      "category": "Personal",
+      "link": "",
+      "text": "",
+      "images": [
+        {
+          "src": "images/portugal-posters.jpg",
+          "alt": "Woman in a red Portugal jersey leaning against a poster-covered wall",
+          "tone": "#b0453a",
+          "ratio": "3/4"
+        }
+      ]
+    },
+    {
+      "title": "Blue Wall",
+      "category": "Personal",
+      "link": "",
+      "text": "",
+      "images": [
+        {
+          "src": "images/portugal-blue-wall.jpg",
+          "alt": "Woman in a red Portugal jersey with hands on her head against a blue and yellow wall",
+          "tone": "#2a4fa8",
+          "ratio": "3/4"
+        }
+      ]
+    },
+    {
+      "title": "Crouch",
+      "category": "Personal",
+      "link": "",
+      "text": "",
+      "images": [
+        {
+          "src": "images/portugal-crouch.jpg",
+          "alt": "Woman in a red Portugal jersey crouching in front of a yellow mural",
+          "tone": "#e8c21a",
+          "ratio": "3/4"
+        }
+      ]
+    },
+    {
+      "title": "Topicals Wink",
+      "category": "Editorial",
+      "link": "",
+      "text": "",
+      "images": [
+        {
+          "src": "images/topicals-wink.jpg",
+          "alt": "Smiling woman with Faded eye patches winking and holding a Topicals tube against pink",
+          "tone": "#e58fc8",
+          "ratio": "3/4"
+        }
+      ]
+    },
+    {
+      "title": "Profile",
+      "category": "Personal",
+      "link": "",
+      "text": "",
+      "images": [
+        {
+          "src": "images/portugal-profile.jpg",
+          "alt": "Woman in a red Portugal jersey in profile with a second model behind her",
+          "tone": "#c88a4a",
+          "ratio": "3/4"
+        }
+      ]
     }
   ],
   "about": {
