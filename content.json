@@ -4,7 +4,7 @@
   "linkedin": "https://www.linkedin.com/in/nancyhenryn/",
   "hero": {
     "image": {
-      "src": "",
+      "src": "images/_dsc9995-3.jpg",
       "alt": "Two women in football jerseys against a metal shutter",
       "tone": "#6b3a2a"
     }
@@ -15,146 +15,7 @@
     "Events & Headshots",
     "Personal"
   ],
-  "projects": [
-    {
-      "title": "Topicals Beauty Editorial",
-      "category": "Editorial",
-      "link": "",
-      "text": "A color-led beauty editorial concept inspired by Topicals.",
-      "images": [
-        {
-          "src": "",
-          "alt": "Beauty editorial, two models with Topicals product",
-          "tone": "#e58fb5",
-          "ratio": "3/4"
-        },
-        {
-          "src": "",
-          "alt": "Beauty editorial, frame 2",
-          "tone": "#c96591",
-          "ratio": "3/4"
-        }
-      ]
-    },
-    {
-      "title": "Fruit Market",
-      "category": "Commercial",
-      "link": "",
-      "text": "A fashion concept shoot set in a neighborhood fruit market.",
-      "images": [
-        {
-          "src": "",
-          "alt": "Two models posing in a fruit market under striped umbrellas",
-          "tone": "#e0822e",
-          "ratio": "3/4"
-        },
-        {
-          "src": "",
-          "alt": "Fruit market, frame 2",
-          "tone": "#3f7fbf",
-          "ratio": "3/4"
-        }
-      ]
-    },
-    {
-      "title": "Sunflower Portrait",
-      "category": "Personal",
-      "link": "",
-      "text": "Studio portrait in red against violet.",
-      "images": [
-        {
-          "src": "",
-          "alt": "Portrait with sunflowers in hair, red sweater, purple backdrop",
-          "tone": "#9b3fb5",
-          "ratio": "3/4"
-        }
-      ]
-    },
-    {
-      "title": "Fashionology Summit",
-      "category": "Events & Headshots",
-      "link": "https://inframebynancy.pixieset.com/fashionologysummit/",
-      "text": "Media team coverage of the Fashionology Summit.",
-      "images": [
-        {
-          "src": "",
-          "alt": "Fashionology Summit",
-          "tone": "#8fb6d9",
-          "ratio": "3/4"
-        }
-      ]
-    },
-    {
-      "title": "Monique Leshman E-commerce",
-      "category": "Commercial",
-      "link": "https://inframebynancy.pixieset.com/moniqueleshmanecommshoot/",
-      "text": "E-commerce fashion imagery for Monique Leshman's collection launch.",
-      "images": [
-        {
-          "src": "",
-          "alt": "Monique Leshman e-commerce shoot",
-          "tone": "#b8a089",
-          "ratio": "3/4"
-        }
-      ]
-    },
-    {
-      "title": "Creativeface Magazine, NYC Issue",
-      "category": "Editorial",
-      "link": "",
-      "text": "Editorial story for Creativeface Magazine's New York City issue.",
-      "images": [
-        {
-          "src": "",
-          "alt": "Creativeface editorial",
-          "tone": "#e8b98a",
-          "ratio": "3/4"
-        }
-      ]
-    },
-    {
-      "title": "World Cup",
-      "category": "Personal",
-      "link": "",
-      "text": "A concept shoot celebrating football culture and the fans who carry it.",
-      "images": [
-        {
-          "src": "",
-          "alt": "World Cup concept",
-          "tone": "#b23a2e",
-          "ratio": "3/4"
-        }
-      ]
-    },
-    {
-      "title": "And Then Some",
-      "category": "Personal",
-      "link": "",
-      "text": "An ongoing portrait series.",
-      "images": [
-        {
-          "src": "",
-          "alt": "And Then Some portrait",
-          "tone": "#5a3326",
-          "ratio": "3/4"
-        }
-      ]
-    },
-    {
-      "title": "Events and Headshots",
-      "category": "Events & Headshots",
-      "link": "https://inframebynancy.pixieset.com/",
-      "text": "Event coverage and professional headshots.",
-      "images": [
-        {
-          "src": "",
-          "alt": "Headshot",
-          "tone": "#7d6a5e",
-          "ratio": "3/4"
-        }
-      ]
-    }
-  ],
+  "projects": [],
   "about": {
     "image": {
       "src": "",
