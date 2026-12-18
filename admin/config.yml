@@ -56,6 +56,21 @@ collections:
                   - { label: Shape, name: ratio, widget: select, default: "3/4", options: [{ label: Portrait, value: "3/4" }, { label: Tall portrait, value: "4/5" }, { label: Landscape, value: "3/2" }, { label: Square, value: "1/1" }] }
                   - { label: Placeholder color, name: tone, widget: string, required: false }
 
+          - label: More tile (last tile in Work, links to Pixieset)
+            name: more
+            widget: object
+            fields:
+              - { label: Big word, name: label, widget: string, default: "More" }
+              - { label: Small line under it, name: sub, widget: string, required: false }
+              - { label: Link, name: link, widget: string }
+              - label: Background photo
+                name: image
+                widget: object
+                fields:
+                  - { label: Photo, name: src, widget: image, required: false, choose_url: false }
+                  - { label: Short description, name: alt, widget: string, required: false }
+                  - { label: Placeholder color, name: tone, widget: hidden, default: "#3a2a22" }
+
           - label: About me
             name: about
             widget: object
