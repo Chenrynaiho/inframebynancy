@@ -92,20 +92,9 @@
 
 <footer>© <span id="yr"></span> In Frame by Nancy</footer>
 
-<dialog id="lightbox" aria-labelledby="lbTitle">
-  <div class="lb-head">
-    <div>
-      <h3 id="lbTitle"></h3>
-      <p id="lbText"></p>
-    </div>
-    <button class="round" id="lbClose" aria-label="Close">✕</button>
-  </div>
-  <div class="lb-track" id="lbTrack"></div>
-  <div class="lb-nav">
-    <button class="round" id="lbPrev" aria-label="Previous photo">←</button>
-    <span id="lbCount"></span>
-    <button class="round" id="lbNext" aria-label="Next photo">→</button>
-  </div>
+<dialog id="lightbox" aria-label="Photo">
+  <button class="lb-x" id="lbClose" aria-label="Close">✕</button>
+  <img id="lbImg" alt="">
 </dialog>
 
 <script src="app.js"></script>

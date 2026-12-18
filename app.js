@@ -91,36 +91,28 @@ fetch("content.json", { cache: "no-cache" }).then((r) => r.json()).then((S) => {
 
   $("yr").textContent = new Date().getFullYear();
 
-  // Lightbox gallery
-  const lb = $("lightbox"), track = $("lbTrack");
-  let idx = 0, count = 0;
-  const go = (n) => {
-    idx = Math.max(0, Math.min(count - 1, n));
-    track.children[idx]?.scrollIntoView({ behavior: "smooth", inline: "center", block: "nearest" });
-    $("lbCount").textContent = `${idx + 1} / ${count}`;
+  // Lightbox: click a photo to see it full size, nothing else
+  const lb = $("lightbox"), lbImg = $("lbImg");
+  let order = [], pos = 0;
+  const show = (n) => {
+    pos = (n + order.length) % order.length;
+    const im = S.projects[order[pos]].images[0];
+    lbImg.src = im.src || "";
+    lbImg.alt = im.alt || "";
   };
   $("grid").addEventListener("click", (e) => {
     const t = e.target.closest("button.tile");
-    if (!t) return;
-    const p = S.projects[+t.dataset.i];
-    $("lbTitle").textContent = p.title || "";
-    $("lbTitle").hidden = true;
-    $("lbText").textContent = p.text || "";
-    $("lbText").hidden = !p.text;
-    count = p.images.length;
-    track.innerHTML = p.images.map((im, k) => `<div>${photo(im, `Photo ${k + 1}`)}</div>`).join("");
+    if (!t || !S.projects[+t.dataset.i].images[0]?.src) return;
+    order = [...$("grid").querySelectorAll("button.tile")].map((b) => +b.dataset.i)
+      .filter((i) => S.projects[i].images[0]?.src);
+    show(order.indexOf(+t.dataset.i));
     lb.showModal();
-    idx = 0;
-    track.scrollLeft = 0;
-    $("lbCount").textContent = `1 / ${count}`;
   });
   $("lbClose").addEventListener("click", () => lb.close());
-  $("lbPrev").addEventListener("click", () => go(idx - 1));
-  $("lbNext").addEventListener("click", () => go(idx + 1));
-  lb.addEventListener("click", (e) => { if (e.target === lb) lb.close(); });
+  lb.addEventListener("click", (e) => { if (e.target === lb || e.target === lbImg) lb.close(); });
   lb.addEventListener("keydown", (e) => {
-    if (e.key === "ArrowLeft") go(idx - 1);
-    if (e.key === "ArrowRight") go(idx + 1);
+    if (e.key === "ArrowRight") show(pos + 1);
+    if (e.key === "ArrowLeft") show(pos - 1);
   });
 });
 
