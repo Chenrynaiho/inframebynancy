@@ -85,6 +85,188 @@
           "ratio": "3/4"
         }
       ]
+    },
+    {
+      "title": "Shutter",
+      "category": "Personal",
+      "link": "",
+      "text": "",
+      "images": [
+        {
+          "src": "images/portugal-duo.jpg",
+          "alt": "Two women in a white jersey and a red Portugal jersey against a metal shutter",
+          "tone": "#b5a888",
+          "ratio": "3/4"
+        }
+      ]
+    },
+    {
+      "title": "Graffiti Portrait",
+      "category": "Personal",
+      "link": "",
+      "text": "",
+      "images": [
+        {
+          "src": "images/graffiti-portrait.jpg",
+          "alt": "Young man in a black knit polo leaning on a graffiti wall",
+          "tone": "#8a3a3a",
+          "ratio": "3/4"
+        }
+      ]
+    },
+    {
+      "title": "Fruit Market",
+      "category": "Personal",
+      "link": "",
+      "text": "",
+      "images": [
+        {
+          "src": "images/fruit-market.jpg",
+          "alt": "Two models in football jerseys posing at a fruit stand under striped umbrellas",
+          "tone": "#e0822e",
+          "ratio": "3/4"
+        }
+      ]
+    },
+    {
+      "title": "Sunlight",
+      "category": "Personal",
+      "link": "",
+      "text": "",
+      "images": [
+        {
+          "src": "images/fruit-market-sunlight.jpg",
+          "alt": "Two models in sunlight, one resting a hand on the other's shoulder",
+          "tone": "#8a5a3a",
+          "ratio": "3/4"
+        }
+      ]
+    },
+    {
+      "title": "Long Island",
+      "category": "Personal",
+      "link": "",
+      "text": "",
+      "images": [
+        {
+          "src": "images/long-island-jersey.jpg",
+          "alt": "Model in a white Long Island Soccer Club jersey under a striped umbrella",
+          "tone": "#d8c9a8",
+          "ratio": "3/4"
+        }
+      ]
+    },
+    {
+      "title": "Couple Portrait",
+      "category": "Personal",
+      "link": "",
+      "text": "",
+      "images": [
+        {
+          "src": "images/couple-portrait.jpg",
+          "alt": "Couple embracing in front of a green backdrop",
+          "tone": "#7aa83c",
+          "ratio": "3/4"
+        }
+      ]
+    },
+    {
+      "title": "Be Mine",
+      "category": "Personal",
+      "link": "",
+      "text": "",
+      "images": [
+        {
+          "src": "images/be-mine.jpg",
+          "alt": "Woman with white ribbons in her braids holding a heart lollipop against pink",
+          "tone": "#e58fb5",
+          "ratio": "3/4"
+        }
+      ]
+    },
+    {
+      "title": "Cream",
+      "category": "Personal",
+      "link": "",
+      "text": "",
+      "images": [
+        {
+          "src": "images/cream-portrait.jpg",
+          "alt": "Woman in an off-shoulder cream top against a peach backdrop",
+          "tone": "#e9b98a",
+          "ratio": "3/4"
+        }
+      ]
+    },
+    {
+      "title": "Denim",
+      "category": "Personal",
+      "link": "",
+      "text": "",
+      "images": [
+        {
+          "src": "images/denim-portrait.jpg",
+          "alt": "Smiling woman in a denim halter and white headband against orange",
+          "tone": "#d9804a",
+          "ratio": "3/4"
+        }
+      ]
+    },
+    {
+      "title": "Topicals Beauty",
+      "category": "Editorial",
+      "link": "",
+      "text": "",
+      "images": [
+        {
+          "src": "images/topicals-beauty.jpg",
+          "alt": "Two models with Faded eye patches holding a Topicals serum against pink",
+          "tone": "#e58fb5",
+          "ratio": "3/4"
+        }
+      ]
+    },
+    {
+      "title": "Blue Portrait",
+      "category": "Personal",
+      "link": "",
+      "text": "",
+      "images": [
+        {
+          "src": "images/blue-portrait.jpg",
+          "alt": "Man in a black hoodie leaning on a chair against a blue backdrop",
+          "tone": "#2ea3cf",
+          "ratio": "3/4"
+        }
+      ]
+    },
+    {
+      "title": "Violet",
+      "category": "Personal",
+      "link": "",
+      "text": "",
+      "images": [
+        {
+          "src": "images/violet-portrait.jpg",
+          "alt": "Woman in an orange faux fur wrap glancing back against a violet backdrop",
+          "tone": "#8a7ad0",
+          "ratio": "3/4"
+        }
+      ]
+    },
+    {
+      "title": "Sunflower",
+      "category": "Personal",
+      "link": "",
+      "text": "",
+      "images": [
+        {
+          "src": "images/sunflower-portrait.jpg",
+          "alt": "Woman with sunflowers in her hair in a red turtleneck against purple",
+          "tone": "#b04fc0",
+          "ratio": "3/4"
+        }
+      ]
     }
   ],
   "about": {
