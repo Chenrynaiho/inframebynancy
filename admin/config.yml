@@ -1,0 +1,90 @@
+backend:
+  name: git-gateway
+  branch: main
+
+site_url: https://inframebynancy.com
+display_url: https://inframebynancy.com
+media_folder: images
+public_folder: images
+
+collections:
+  - name: site
+    label: My site
+    files:
+      - name: content
+        label: Edit my site
+        file: content.json
+        format: json
+        fields:
+          - { label: Email, name: email, widget: string }
+          - { label: Instagram handle (no @), name: instagram, widget: string }
+          - { label: LinkedIn link, name: linkedin, widget: string, required: false }
+
+          - label: Big photo at the top
+            name: hero
+            widget: object
+            fields:
+              - label: Photo
+                name: image
+                widget: object
+                fields:
+                  - { label: Photo, name: src, widget: image, required: false, choose_url: false }
+                  - { label: Short description (for screen readers and Google), name: alt, widget: string, required: false }
+                  - { label: Placeholder color (used until you add a photo), name: tone, widget: string, required: false }
+
+          - label: Filter buttons on the Work section
+            name: categories
+            widget: list
+            field: { label: Category, name: category, widget: string }
+
+          - label: Projects
+            name: projects
+            widget: list
+            summary: "{{fields.title}} · {{fields.category}}"
+            fields:
+              - { label: Title, name: title, widget: string }
+              - { label: Category (must match a filter button), name: category, widget: string }
+              - { label: Pixieset gallery link (optional; the tile opens this instead), name: link, widget: string, required: false }
+              - { label: Short description, name: text, widget: text, required: false }
+              - label: Photos (the first one is the cover)
+                name: images
+                widget: list
+                summary: "{{fields.alt}}"
+                fields:
+                  - { label: Photo, name: src, widget: image, required: false, choose_url: false }
+                  - { label: Short description, name: alt, widget: string, required: false }
+                  - { label: Shape, name: ratio, widget: select, default: "3/4", options: [{ label: Portrait, value: "3/4" }, { label: Tall portrait, value: "4/5" }, { label: Landscape, value: "3/2" }, { label: Square, value: "1/1" }] }
+                  - { label: Placeholder color, name: tone, widget: string, required: false }
+
+          - label: About me
+            name: about
+            widget: object
+            fields:
+              - label: Photo
+                name: image
+                widget: object
+                fields:
+                  - { label: Photo, name: src, widget: image, required: false, choose_url: false }
+                  - { label: Short description, name: alt, widget: string, required: false }
+                  - { label: Placeholder color, name: tone, widget: string, required: false }
+                  - { label: Shape, name: ratio, widget: hidden, default: "4/5" }
+              - { label: Opening line, name: intro, widget: string }
+              - label: Bullet points
+                name: points
+                widget: list
+                field: { label: Point, name: point, widget: string }
+              - { label: Closing line, name: outro, widget: string }
+
+          - label: Testimonials
+            name: testimonials
+            widget: list
+            summary: "{{fields.name}}"
+            fields:
+              - { label: Quote, name: quote, widget: text }
+              - { label: Name, name: name, widget: string }
+              - { label: Role or company, name: role, widget: string }
+
+          - label: Services in the inquiry form
+            name: services
+            widget: list
+            field: { label: Service, name: service, widget: string }
